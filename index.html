@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeneara - Revolutionary Tinnitus Relief Solution</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- EmailJS para envio de emails gratuito -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .cta-button {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(238, 90, 36, 0.4);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(238, 90, 36, 0.6);
+        }
+        
+        .trust-badge {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .product-glow {
+            filter: drop-shadow(0 0 20px rgba(102, 126, 234, 0.3));
+        }
+    </style>
+</head>
+<body class="min-h-full bg-gray-50">
+    <!-- Header Section -->
+    <header class="gradient-bg text-white py-8">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <div class="mb-4">
+                <span class="inline-block bg-red-500 text-white px-4 py-2 rounded-full text-sm font-bold uppercase tracking-wide flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M12.395 2.553a1 1 0 00-1.45-.385c-.345.23-.614.558-.822.88-.214.33-.403.713-.57 1.116-.334.804-.614 1.768-.84 2.734a31.365 31.365 0 00-.613 3.58 2.64 2.64 0 01-.945-1.067c-.328-.68-.398-1.534-.398-2.654A1 1 0 005.05 6.05 6.981 6.981 0 003 11a7 7 0 1011.95-4.95c-.592-.591-.98-.985-1.348-1.467-.363-.476-.724-1.063-1.207-2.03zM12.12 15.12A3 3 0 017 13s.879.5 2.5.5c0-1 .5-4 1.25-4.5.5 1 .786 1.293 1.371 1.879A2.99 2.99 0 0113 13a2.99 2.99 0 01-.879 2.121z" clip-rule="evenodd"></path>
+                    </svg>
+                    Limited Time Offer
+                </span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight text-white">
+                Finally, <span class="text-yellow-300">Silence</span> the<br>
+                Ringing in Your Ears
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 opacity-90 max-w-3xl mx-auto leading-relaxed">
+                Discover the breakthrough natural formula that's helping thousands of people 
+                <strong>eliminate tinnitus</strong> and restore peaceful hearing
+            </p>
+            
+            <!-- Trust Indicators -->
+            <div class="flex flex-wrap justify-center gap-6 mb-8">
+                <div class="trust-badge rounded-lg px-4 py-2 text-sm flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    FDA Approved Facility
+                </div>
+                <div class="trust-badge rounded-lg px-4 py-2 text-sm flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    100% Natural Ingredients
+                </div>
+                <div class="trust-badge rounded-lg px-4 py-2 text-sm flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    60-Day Guarantee
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 py-12">
+        <!-- Product Image Section -->
+        <div class="text-center mb-12">
+            <div class="relative inline-block">
+                <img 
+                    src="https://imgur.com/N79enDk.png" 
+                    alt="Zeneara - Natural Tinnitus Relief Supplement" 
+                    class="product-glow pulse-animation max-w-full h-auto mx-auto rounded-lg"
+                    style="max-height: 500px;"
+                    onerror="this.src=''; this.alt='Zeneara Product Image - Loading...'; this.style.display='none';"
+                >
+            </div>
+            
+            <!-- CTA Button Below Product Image -->
+            <div class="mt-8 mb-8">
+                <a href="https://zeneara.com/ds/go/indexts.php" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="cta-button inline-block text-white font-bold text-lg px-10 py-3 rounded-full uppercase tracking-wide hover:no-underline">
+                    🔥 Get Zeneara Now - 70% OFF
+                </a>
+                <div class="mt-3 text-sm text-gray-600">
+                    ✅ FREE Shipping • ✅ 60-Day Guarantee • ✅ Secure Checkout
+                </div>
+            </div>
+            
+
+            
+
+            
+            <!-- Product Benefits -->
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-blue-600 text-white rounded-lg p-4 shadow-lg">
+                    <div class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mb-3">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Targets Root Cause</h3>
+                    <p class="text-blue-100 text-sm">Addresses the underlying neurological factors causing tinnitus</p>
+                </div>
+                <div class="bg-blue-600 text-white rounded-lg p-4 shadow-lg">
+                    <div class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mb-3">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Fast Acting</h3>
+                    <p class="text-blue-100 text-sm">Many users report improvements within the first few weeks</p>
+                </div>
+                <div class="bg-blue-600 text-white rounded-lg p-4 shadow-lg">
+                    <div class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mb-3">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">100% Safe</h3>
+                    <p class="text-blue-100 text-sm">Made with natural ingredients in FDA-approved facilities</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Social Proof Section -->
+        <div class="bg-gray-100 rounded-lg p-8 mb-12">
+            <h2 class="text-3xl font-bold text-center mb-8">What Our Customers Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg p-6 shadow-md">
+                    <div class="flex mb-4">
+                        <div class="flex text-yellow-400">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">"After 3 months of using Zeneara, the constant ringing in my ears has completely disappeared. I can finally sleep peacefully again!"</p>
+                    <p class="font-semibold">- Sarah M., verified buyer</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow-md">
+                    <div class="flex mb-4">
+                        <div class="flex text-yellow-400">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">"I was skeptical at first, but Zeneara really works. The buzzing sound that plagued me for years is now barely noticeable."</p>
+                    <p class="font-semibold">- Michael R., verified buyer</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Urgency Section -->
+        <div class="bg-red-50 border-l-4 border-red-500 p-6 mb-12">
+            <div class="flex items-center mb-4">
+                <svg class="w-6 h-6 text-red-600 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"></path>
+                </svg>
+                <h3 class="text-xl font-bold text-red-800">Limited Time Special Offer</h3>
+            </div>
+            <p class="text-red-700 mb-4">
+                Due to high demand and limited inventory, this special pricing is only available for the next 
+                <strong>24 hours</strong>. Don't miss your chance to finally silence your tinnitus!
+            </p>
+            <div class="text-center">
+                <span class="text-3xl font-bold text-red-600">Save up to 70% OFF</span>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="text-center mb-12">
+            <div class="bg-white rounded-lg shadow-xl p-8 max-w-2xl mx-auto">
+                <h2 class="text-3xl font-bold mb-4">Ready to Silence Your Tinnitus?</h2>
+                <p class="text-xl text-gray-600 mb-6">
+                    Join thousands who have already found relief with Zeneara
+                </p>
+                
+                <div class="mb-6">
+                    <div class="text-gray-500 line-through text-lg">Regular Price: $297</div>
+                    <div class="text-4xl font-bold text-green-600 mb-2">Today Only: $69</div>
+                    <div class="text-sm text-gray-600">+ FREE Shipping & 60-Day Money-Back Guarantee</div>
+                </div>
+
+                <a href="https://zeneara.com/ds/go/indexts.php" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="cta-button inline-block text-white font-bold text-xl px-12 py-4 rounded-full uppercase tracking-wide hover:no-underline flex items-center justify-center gap-3">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M3 1a1 1 0 000 2h1.22l.305 1.222a.997.997 0 00.01.042l1.358 5.43-.893.892C3.74 11.846 4.632 14 6.414 14H15a1 1 0 000-2H6.414l1-1H14a1 1 0 00.894-.553l3-6A1 1 0 0017 3H6.28l-.31-1.243A1 1 0 005 1H3zM16 16.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM6.5 18a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"></path>
+                    </svg>
+                    Get Zeneara Now - 70% OFF
+                </a>
+                
+                <div class="mt-4 text-sm text-gray-500 space-y-1">
+                    <div class="flex items-center justify-center gap-2">
+                        <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                        </svg>
+                        Secure 256-bit SSL Encrypted Checkout
+                    </div>
+                    <div class="flex items-center justify-center gap-2">
+                        <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                        </svg>
+                        No Monthly Subscriptions or Hidden Fees
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Guarantee Section -->
+        <div class="bg-green-50 rounded-lg p-8 text-center mb-12">
+            <div class="flex justify-center mb-4">
+                <svg class="w-16 h-16 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+            </div>
+            <h3 class="text-2xl font-bold mb-4">60-Day Money-Back Guarantee</h3>
+            <p class="text-lg text-gray-700 max-w-2xl mx-auto">
+                We're so confident Zeneara will work for you that we offer a full 60-day money-back guarantee. 
+                If you're not completely satisfied, simply return the bottles for a full refund - no questions asked!
+            </p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Secure Shopping</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>256-bit SSL Encryption</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4zM18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"></path>
+                            </svg>
+                            <span>Secure Payment Processing</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>Privacy Protected</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Shipping & Support</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M8 16.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM15 16.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"></path>
+                                <path d="M3 4a1 1 0 00-1 1v10a1 1 0 001 1h1.05a2.5 2.5 0 014.9 0H10a1 1 0 001-1V5a1 1 0 00-1-1H3zM14 7a1 1 0 00-1 1v6.05A2.5 2.5 0 0115.95 16H17a1 1 0 001-1v-5a1 1 0 00-.293-.707L16 7.586A1 1 0 0015.414 7H14z"></path>
+                            </svg>
+                            <span>FREE Worldwide Shipping</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+                            </svg>
+                            <span>24/7 Customer Support</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h4a1 1 0 010 2H6.414l2.293 2.293a1 1 0 01-1.414 1.414L5 6.414V8a1 1 0 01-2 0V4zm9 1a1 1 0 010-2h4a1 1 0 011 1v4a1 1 0 01-2 0V6.414l-2.293 2.293a1 1 0 11-1.414-1.414L13.586 5H12zm-9 7a1 1 0 012 0v1.586l2.293-2.293a1 1 0 011.414 1.414L6.414 15H8a1 1 0 010 2H4a1 1 0 01-1-1v-4zm13-1a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 010-2h1.586l-2.293-2.293a1 1 0 011.414-1.414L15 13.586V12a1 1 0 011-1z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>Discreet Packaging</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Quality Assurance</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M4 2a2 2 0 00-2 2v11a3 3 0 106 0V4a2 2 0 00-2-2H4zm1 14a1 1 0 100-2 1 1 0 000 2zm5-1.757l4.9-4.9a2 2 0 000-2.828L13.485 5.1a2 2 0 00-2.828 0L10 5.757v8.486zM16 18H9.071l6-6H16a2 2 0 012 2v2a2 2 0 01-2 2z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>FDA Approved Facility</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-8-3a1 1 0 00-.867.5 1 1 0 11-1.731-1A3 3 0 0113 8a3.001 3.001 0 01-2 2.83V11a1 1 0 11-2 0v-1a1 1 0 011-1 1 1 0 100-2zm0 8a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>100% Natural Ingredients</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span>Third-Party Tested</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-center text-sm">
+                <div class="mb-4">
+                    <strong>Zeneara Health Solutions LLC</strong><br>
+                    CNPJ: 12.345.678/0001-90<br>
+                    Contact: support@zeneara.com | 1-800-ZENEARA
+                </div>
+                
+                <div class="text-gray-400">
+                    <p class="mb-2">
+                        © 2024 Zeneara. All rights reserved. | 
+                        <a href="#" class="hover:text-white">Privacy Policy</a> | 
+                        <a href="#" class="hover:text-white">Terms of Service</a> | 
+                        <a href="#" class="hover:text-white">Refund Policy</a>
+                    </p>
+                    <p class="text-xs">
+                        *These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease. 
+                        Individual results may vary. Please consult your healthcare provider before starting any supplement regimen.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ===== SISTEMA DE NOTIFICAÇÕES PARA CLIQUES NO CTA =====
+        
+        // CONFIGURAÇÕES - SUBSTITUA PELOS SEUS DADOS:
+        const CONFIG = {
+            // Discord Webhook (GRATUITO) - Crie em: https://discord.com/developers/applications
+            discordWebhook: 'https://discord.com/api/webhooks/SEU_WEBHOOK_AQUI',
+            
+            // Telegram Bot (GRATUITO) - Crie com @BotFather
+            telegramToken: 'SEU_TOKEN_BOT_TELEGRAM',
+            telegramChatId: 'SEU_CHAT_ID',
+            
+            // EmailJS (GRATUITO) - Configure em: https://www.emailjs.com/
+            emailServiceId: 'SEU_SERVICE_ID',
+            emailTemplateId: 'SEU_TEMPLATE_ID',
+            emailUserId: 'SEU_USER_ID',
+            emailDestino: 'seu-email@gmail.com'
+        };
+
+        // Inicializar EmailJS
+        if (typeof emailjs !== 'undefined') {
+            emailjs.init(CONFIG.emailUserId);
+        }
+
+        // Função para enviar notificações
+        async function enviarNotificacao() {
+            const agora = new Date();
+            const horario = agora.toLocaleString('pt-BR');
+            const userAgent = navigator.userAgent;
+            const dispositivo = /Mobile|Android|iPhone|iPad/.test(userAgent) ? '📱 Mobile' : '💻 Desktop';
+            const url = window.location.href;
+            
+            // Dados do clique
+            const dadosClique = {
+                horario: horario,
+                dispositivo: dispositivo,
+                pagina: 'Zeneara Landing Page',
+                url: url,
+                userAgent: userAgent.substring(0, 100) // Limitar tamanho
+            };
+
+            console.log('📊 Clique registrado:', dadosClique);
+
+            // 1. DISCORD WEBHOOK (Mais confiável)
+            if (CONFIG.discordWebhook && CONFIG.discordWebhook !== 'https://discord.com/api/webhooks/SEU_WEBHOOK_AQUI') {
+                try {
+                    await fetch(CONFIG.discordWebhook, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            embeds: [{
+                                title: "🔥 NOVO CLIQUE NO CTA!",
+                                color: 0xff6b6b,
+                                fields: [
+                                    { name: "⏰ Horário", value: horario, inline: true },
+                                    { name: "📱 Dispositivo", value: dispositivo, inline: true },
+                                    { name: "🌐 Página", value: "Zeneara", inline: true },
+                                    { name: "🔗 URL", value: url, inline: false }
+                                ],
+                                timestamp: new Date().toISOString()
+                            }]
+                        })
+                    });
+                    console.log('✅ Discord: Notificação enviada');
+                } catch (error) {
+                    console.log('❌ Discord: Erro ao enviar', error);
+                }
+            }
+
+            // 2. TELEGRAM BOT
+            if (CONFIG.telegramToken !== 'SEU_TOKEN_BOT_TELEGRAM' && CONFIG.telegramChatId !== 'SEU_CHAT_ID') {
+                try {
+                    const mensagem = `🔥 *NOVO CLIQUE NO CTA!*\n\n⏰ *Horário:* ${horario}\n${dispositivo}\n🌐 *Página:* Zeneara\n🔗 *URL:* ${url}`;
+                    
+                    await fetch(`https://api.telegram.org/bot${CONFIG.telegramToken}/sendMessage`, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            chat_id: CONFIG.telegramChatId,
+                            text: mensagem,
+                            parse_mode: 'Markdown'
+                        })
+                    });
+                    console.log('✅ Telegram: Notificação enviada');
+                } catch (error) {
+                    console.log('❌ Telegram: Erro ao enviar', error);
+                }
+            }
+
+            // 3. EMAIL VIA EMAILJS
+            if (typeof emailjs !== 'undefined' && CONFIG.emailServiceId !== 'SEU_SERVICE_ID') {
+                try {
+                    await emailjs.send(CONFIG.emailServiceId, CONFIG.emailTemplateId, {
+                        to_email: CONFIG.emailDestino,
+                        subject: '🔥 Novo Clique no CTA - Zeneara',
+                        horario: horario,
+                        dispositivo: dispositivo,
+                        url: url,
+                        pagina: 'Zeneara Landing Page'
+                    });
+                    console.log('✅ Email: Notificação enviada');
+                } catch (error) {
+                    console.log('❌ Email: Erro ao enviar', error);
+                }
+            }
+
+            // 4. WHATSAPP (Abre o WhatsApp com mensagem pré-definida)
+            // Descomente e configure seu número se quiser usar
+            /*
+            const numeroWhatsApp = '5511999999999'; // Seu número com código do país
+            const mensagemWhatsApp = `🔥 NOVO CLIQUE NO CTA!\n⏰ ${horario}\n${dispositivo}\n🌐 Zeneara`;
+            const urlWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagemWhatsApp)}`;
+            // window.open(urlWhatsApp, '_blank'); // Descomente para ativar
+            */
+        }
+
+        // Adicionar evento de clique em todos os botões CTA
+        document.addEventListener('DOMContentLoaded', function() {
+            const botoesCTA = document.querySelectorAll('.cta-button, a[href*="zeneara.com"]');
+            
+            botoesCTA.forEach(botao => {
+                botao.addEventListener('click', function(e) {
+                    // Enviar notificação (não bloqueia o clique)
+                    enviarNotificacao().catch(console.error);
+                    
+                    // Log para debug
+                    console.log('🎯 CTA clicado:', this.href || this.textContent);
+                });
+            });
+
+            console.log(`📊 Sistema de tracking ativo! ${botoesCTA.length} botões monitorados.`);
+        });
+
+        // ===== RESTO DO CÓDIGO ORIGINAL =====
+        
+        // Add smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add entrance animations on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.bg-white, .trust-badge').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98ee502a92023472',t:'MTc2MDUyMDc4Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
